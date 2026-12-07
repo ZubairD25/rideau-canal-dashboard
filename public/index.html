@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rideau Canal Monitoring</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Rideau Canal Skateway</h1>
+        <p>Real time Ice Conditions Monitoring System</p>
+        <p>Simulated sensor data</p>
+    </header>
+
+    <main>
+        <section class="system-status">
+            <h2>Overall System Status</h2>
+            <span id="overall-status">Loading...</span>
+            <p id="last-updated"></p>
+        </section>
+
+        <h2>Current Conditions</h2>
+        <section id="location-cards"></section>
+
+        <h2>Historical Trends - Last Hour</h2>
+
+        <section class="charts">
+            <div class="chart-container">
+                <h3>Ice Thickness</h3>
+                <canvas id="ice-chart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h3>Surface Temperature</h3>
+                <canvas id="temperature-chart"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>CST8916 - Real-time Monitoring Project</p>
+        <p>Automatically refreshes every 30 seconds</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
